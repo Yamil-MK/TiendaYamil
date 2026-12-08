@@ -1,27 +1,74 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.encabezado-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.encabezado-logo img {
+  width: 50px;
+  height: auto;
+}
+
+.encabezado-logo h1 {
+  margin: 0;
+}
+
 nav ul {
-  list-style: none;  
+  list-style: none;
   margin: 20px 0 0 0;
-  padding: 0;    
-  display: flex; 
-  justify-content: center; 
-  gap: 15px;          
-  flex-wrap: wrap;        
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
 nav a {
   display: inline-block;
-  text-decoration: none; 
-  background-color: #007bff; 
-  color: white;   
-  padding: 10px 20px; 
-  border-radius: 8px;    
-  font-family: sans-serif; 
-  font-weight: bold; 
+  text-decoration: none;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+nav a.activo {
+  background-color: #0056b3;
 }
 
 .contenedor {
+  max-width: 800px;
   margin: 30px auto;
   padding: 20px;
   border: 1px solid #ddd;
   border-radius: 8px;
+}
+
+.tarjetas-info {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  flex: 1;
+  min-width: 220px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.tarjeta h3 {
+  margin-top: 0;
+  color: #007bff;
 }
