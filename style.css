@@ -1,7 +1,16 @@
 body {
-  font-family: sans-serif;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
   margin: 0;
-  padding: 20px;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #007bff, #0050a7);
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .encabezado-logo {
@@ -12,12 +21,15 @@ body {
 }
 
 .encabezado-logo img {
-  width: 50px;
-  height: auto;
+  width: 55px;
+  background: white;
+  padding: 5px;
+  border-radius: 50%;
 }
 
 .encabezado-logo h1 {
   margin: 0;
+  font-size: 1.8rem;
 }
 
 nav ul {
@@ -26,46 +38,63 @@ nav ul {
   padding: 0;
   display: flex;
   justify-content: center;
-  gap: 15px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
 nav a {
   display: inline-block;
   text-decoration: none;
-  background-color: #007bff;
+  background-color: rgba(255, 255, 255, 0.2);
   color: white;
   padding: 10px 20px;
-  border-radius: 8px;
+  border-radius: 25px;
   font-weight: bold;
+  transition: 0.3s;
 }
 
-nav a.activo {
-  background-color: #0056b3;
+nav a:hover, nav a.activo {
+  background-color: #ffc107;
+  color: #222;
+  transform: translateY(-2px);
 }
 
 .contenedor {
-  max-width: 800px;
+  max-width: 850px;
   margin: 30px auto;
-  padding: 20px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.contenedor h2 {
+  color: #0056b3;
+  margin-top: 0;
+  border-bottom: 2px solid #f0f4f8;
+  padding-bottom: 10px;
 }
 
 .tarjetas-info {
   display: flex;
-  gap: 15px;
+  gap: 20px;
   margin-top: 20px;
   flex-wrap: wrap;
 }
 
 .tarjeta {
   flex: 1;
-  min-width: 220px;
-  padding: 15px;
-  background-color: #f9f9f9;
-  border: 1px solid #eee;
-  border-radius: 8px;
+  min-width: 230px;
+  padding: 20px;
+  background-color: #f8fafc;
+  border-left: 5px solid #007bff;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
 }
 
 .tarjeta h3 {
@@ -76,18 +105,26 @@ nav a.activo {
 .precio {
   font-weight: bold;
   color: #28a745;
+  font-size: 1.1rem;
   margin-bottom: 0;
 }
 
-.btn-chico {
+.btn-chico, .formulario button {
   display: inline-block;
-  margin-top: 8px;
-  padding: 6px 12px;
+  margin-top: 10px;
+  padding: 10px 16px;
   background-color: #007bff;
   color: white;
   text-decoration: none;
-  border-radius: 5px;
-  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-chico:hover, .formulario button:hover {
+  background-color: #0056b3;
 }
 
 .formulario {
@@ -96,20 +133,14 @@ nav a.activo {
   gap: 10px;
 }
 
-.formulario input,
-.formulario textarea {
-  padding: 8px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  font-family: sans-serif;
+.formulario input, .formulario textarea {
+  padding: 10px;
+  border: 1px solid #ccd6e0;
+  border-radius: 8px;
+  font-family: inherit;
 }
 
-.formulario button {
-  background-color: #007bff;
-  color: white;
-  border: none;
-  padding: 10px;
-  border-radius: 5px;
-  font-weight: bold;
-  cursor: pointer;
+.formulario input:focus, .formulario textarea:focus {
+  outline: none;
+  border-color: #007bff;
 }
