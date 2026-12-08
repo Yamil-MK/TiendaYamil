@@ -72,3 +72,9 @@ nav a.activo {
   margin-top: 0;
   color: #007bff;
 }
+
+.precio {
+  font-weight: bold;
+  color: #28a745;
+  margin-bottom: 0;
+}
